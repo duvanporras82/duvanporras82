@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hola, soy Duvan Porras 👋
 
-<!--
-**duvanporras82/duvanporras82** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+¡Bienvenidos a mi GitHub! 
 
-Here are some ideas to get you started:
+## Acerca de mí
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 **Principal**: Ingeniero de Desarrollo
+- 📍 **Ubicación**: Bogotá
+
+## Habilidades y Tecnologías
+
+Aquí tienes algunas de las herramientas y tecnologías con las que trabajo:
+
+- **Bases de Datos**: MySQL, PostgreSQL , SqlServer 
+- **Control de Versiones**: Git, GitHub   
+
+## Proyectos Destacados
+
+"Próximamente..."
+
+## Contacto
+
+¡No dudes en contactarme si quieres colaborar o tienes alguna pregunta! 😊
+
+- 📧 **Email**: [cporras@wi-mobile.com](cporras@wi-mobile.com)  
+
+## Actividad Reciente en GitHub
+
+¡Aquí puedes ver mi actividad reciente en GitHub!
+
+
+¡Gracias por visitar mi perfil! 
